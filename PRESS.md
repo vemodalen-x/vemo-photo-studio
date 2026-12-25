@@ -2,7 +2,7 @@
 
 **Agent-native photo culling and portfolio sequencing for Windows.**
 
-[Product demo · MP4](https://github.com/vemodalen-x/vemo-photo-studio/releases/download/v0.2.0-beta.1/Lumina-Studio-Demo.mp4) · [Looping demo · GIF](media/workflow.gif) · [Cover · 1600 × 840](media/cover.png)
+[Selection demo · beta 1 · MP4](https://github.com/vemodalen-x/vemo-photo-studio/releases/download/v0.2.0-beta.2/Lumina-Studio-Demo.mp4) · [Looping demo · GIF](media/workflow.gif) · [Cover · 1600 × 840](media/cover.png)
 
 ## Short announcement
 
